@@ -65,6 +65,3 @@ I begin by identifying the problem, requirements, and constraints. I then break 
 
 My responsibilities include protecting user data, developing trustworthy software, reducing avoidable risks, and communicating the limitations of a system honestly. When developing AI systems, I should test them under different conditions, consider unintended outcomes, and avoid making claims that exceed the available evidence. I should also follow organizational security and privacy policies, respect intellectual property, and document my decisions. In this project, the training and completion results demonstrate the agent's performance within a specific maze, but they do not establish that it is safe or reliable in a real-world environment.
 
-## Acknowledgments
-
-This project builds on course-provided starter code. OpenAI's ChatGPT assisted with reviewing the saved notebook and preparing supporting documentation and this README. The reported results come from the saved notebook output.
